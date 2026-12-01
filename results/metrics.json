@@ -1,0 +1,57 @@
+{
+  "test_accuracy": 0.5968,
+  "macro_f1": 0.5495,
+  "weighted_f1": 0.5783,
+  "n_test": 3589,
+  "per_class": {
+    "Angry": {
+      "precision": 0.508,
+      "recall": 0.5193,
+      "f1-score": 0.5136,
+      "support": 491.0
+    },
+    "Disgust": {
+      "precision": 0.4118,
+      "recall": 0.6364,
+      "f1-score": 0.5,
+      "support": 55.0
+    },
+    "Fear": {
+      "precision": 0.4588,
+      "recall": 0.2216,
+      "f1-score": 0.2989,
+      "support": 528.0
+    },
+    "Happy": {
+      "precision": 0.8783,
+      "recall": 0.8294,
+      "f1-score": 0.8531,
+      "support": 879.0
+    },
+    "Sad": {
+      "precision": 0.5,
+      "recall": 0.2912,
+      "f1-score": 0.3681,
+      "support": 594.0
+    },
+    "Surprise": {
+      "precision": 0.6472,
+      "recall": 0.8245,
+      "f1-score": 0.7252,
+      "support": 416.0
+    },
+    "Neutral": {
+      "precision": 0.4707,
+      "recall": 0.7827,
+      "f1-score": 0.5879,
+      "support": 626.0
+    }
+  },
+  "model": "VGG-style CNN (4 conv blocks 64-512, BatchNorm, Dropout, GAP) trained from scratch",
+  "test_split": "FER-2013 PrivateTest",
+  "validation_split": "FER-2013 PublicTest",
+  "epochs_run": 40,
+  "best_val_accuracy": 0.584,
+  "class_weighting": true,
+  "train_minutes_cpu": 150.1
+}
